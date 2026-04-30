@@ -77,13 +77,13 @@ export default function Footer() {
                 <span className="text-cream/80">
                   Saba Clinic, Ground Floor,
                   <br />
-                  Linking Road, Bandra West, Mumbai 400050
+                  Road No. 12, Banjara Hills, Hyderabad 500034
                 </span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="w-4 h-4 text-accent flex-shrink-0" />
-                <a href="tel:+912226000000" className="text-cream/80 hover:text-cream">
-                  +91 22 2600 0000
+                <a href="tel:+914023300000" className="text-cream/80 hover:text-cream">
+                  +91 40 2330 0000
                 </a>
               </li>
               <li className="flex items-center gap-3">

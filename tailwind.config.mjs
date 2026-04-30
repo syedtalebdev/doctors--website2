@@ -7,28 +7,32 @@ export default {
   theme: {
     extend: {
       colors: {
-        ink: '#0c1f2c',
+        // Monvit-inspired healthcare palette: deep teal + coral + white.
+        // Token names kept (cream/navy/sand/accent/rose) so existing
+        // utility classes throughout the codebase pick up the new look
+        // without mass-renaming.
+        ink: '#0f1b1f',
         navy: {
-          50: '#f1f5f8',
-          100: '#dde7ee',
-          200: '#b8cbd9',
-          300: '#86a6bd',
-          400: '#557d9c',
-          500: '#3a6082',
-          600: '#2c4a6b',
-          700: '#243c57',
-          800: '#1a2d44',
-          900: '#0a1d30',
-          950: '#06121f',
+          50: '#f0f6f8',
+          100: '#daeaee',
+          200: '#b1d2da',
+          300: '#7fb1bf',
+          400: '#4f8e9f',
+          500: '#2f7384',
+          600: '#1f5d6e',
+          700: '#194b59',
+          800: '#143b46',
+          900: '#0c2930',
+          950: '#071a1f',
         },
-        cream: '#fbf8f3',
-        sand: '#f1ebe0',
-        accent: '#c8956d',
-        rose: '#e8b4a8',
+        cream: '#ffffff',
+        sand: '#f3f6f8',
+        accent: '#ff6b4a',
+        rose: '#ffe1d7',
       },
       fontFamily: {
-        display: ['var(--font-fraunces)', 'serif'],
-        sans: ['var(--font-dm-sans)', 'system-ui', 'sans-serif'],
+        display: ['var(--font-display)', 'system-ui', 'sans-serif'],
+        sans: ['var(--font-sans)', 'system-ui', 'sans-serif'],
       },
       animation: {
         'fade-up': 'fadeUp 0.8s ease-out forwards',

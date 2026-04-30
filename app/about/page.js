@@ -6,7 +6,7 @@ import CTABanner from '@/components/CTABanner';
 export const metadata = {
   title: 'About — Dr. Mohammed Mukhtar Iftekhar',
   description:
-    'Meet Dr. Mohammed Mukhtar Iftekhar — MBBS, MD (General Medicine). A decade of compassionate general practice in Mumbai, currently consulting at Saba Clinic.',
+    'Meet Dr. Mohammed Mukhtar Iftekhar — MBBS, MD (General Medicine). A decade of compassionate general practice in Hyderabad, currently consulting at Saba Clinic, Banjara Hills.',
 };
 
 export default function AboutPage() {
@@ -37,8 +37,8 @@ export default function AboutPage() {
                 conviction — that good medicine begins long before a prescription is written. It
                 begins with presence, with attention, with the patience to truly understand
                 what's happening with the person sitting across from you. Today he sees patients
-                at <span className="font-semibold text-navy-950">Saba Clinic</span> in Bandra
-                West, Mumbai.
+                at <span className="font-semibold text-navy-950">Saba Clinic</span> in Banjara
+                Hills, Hyderabad.
               </p>
             </div>
 
@@ -79,8 +79,8 @@ export default function AboutPage() {
 
             <div className="md:col-span-8 space-y-6 text-navy-800/85 text-lg leading-relaxed">
               <p>
-                After completing his MBBS from Grant Medical College, Mumbai, and pursuing his
-                MD in General Medicine, Dr. Iftekhar spent five years at one of the city's
+                After completing his MBBS from Osmania Medical College, Hyderabad, and pursuing
+                his MD in General Medicine, Dr. Iftekhar spent five years at one of the city's
                 busiest public hospitals — an experience he calls the most formative of his
                 career.
               </p>
@@ -93,10 +93,10 @@ export default function AboutPage() {
                 "Every patient deserves to feel heard before they're handed a prescription."
               </p>
               <p>
-                In 2014, he established his own practice at Saba Clinic in Bandra — a small,
-                deliberately quiet space designed to do one thing well: deliver thoughtful
-                general medicine to families across Mumbai. A decade and over five thousand
-                patients later, the philosophy hasn't changed.
+                In 2014, he established his own practice at Saba Clinic in Banjara Hills — a
+                small, deliberately quiet space designed to do one thing well: deliver
+                thoughtful general medicine to families across Hyderabad. A decade and over five
+                thousand patients later, the philosophy hasn't changed.
               </p>
               <p>
                 Outside of the consultation room, Dr. Iftekhar continues to publish in
@@ -126,19 +126,19 @@ export default function AboutPage() {
                 icon: GraduationCap,
                 year: '2008',
                 title: 'MBBS',
-                place: 'Grant Medical College, Mumbai',
+                place: 'Osmania Medical College, Hyderabad',
               },
               {
                 icon: BookOpen,
                 year: '2013',
                 title: 'MD General Medicine',
-                place: 'Seth GS Medical College, Mumbai',
+                place: 'Nizam’s Institute of Medical Sciences, Hyderabad',
               },
               {
                 icon: Stethoscope,
                 year: '2014',
                 title: 'Established practice at Saba Clinic',
-                place: 'Bandra West, Mumbai',
+                place: 'Banjara Hills, Hyderabad',
               },
               {
                 icon: Award,

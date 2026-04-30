@@ -3,8 +3,9 @@
 @tailwind utilities;
 
 :root {
-  --font-fraunces: 'Fraunces', serif;
-  --font-dm-sans: 'DM Sans', system-ui, sans-serif;
+  /* Font variables are injected by next/font in layout.js */
+  --shadow-soft: 0 8px 24px -6px rgba(15, 27, 31, 0.06), 0 2px 6px -2px rgba(15, 27, 31, 0.04);
+  --shadow-card: 0 12px 40px -8px rgba(15, 27, 31, 0.08), 0 4px 12px -4px rgba(15, 27, 31, 0.05);
 }
 
 * {
@@ -17,15 +18,21 @@ html {
 }
 
 body {
-  background-color: #fbf8f3;
-  color: #0c1f2c;
-  font-family: var(--font-dm-sans);
+  background-color: #ffffff;
+  color: #0f1b1f;
+  font-family: var(--font-sans), system-ui, sans-serif;
+  letter-spacing: -0.005em;
+}
+
+/* Display family for headlines (replaces serif italic flourishes) */
+.font-display {
+  letter-spacing: -0.02em;
 }
 
 /* Custom selection color */
 ::selection {
-  background-color: #0a1d30;
-  color: #fbf8f3;
+  background-color: #194b59;
+  color: #ffffff;
 }
 
 /* Decorative grain texture */
@@ -39,10 +46,19 @@ body {
   mix-blend-mode: multiply;
 }
 
-/* Subtle dotted background */
+/* Subtle dotted background — retinted to teal */
 .dot-pattern {
-  background-image: radial-gradient(circle, rgba(10, 29, 48, 0.08) 1px, transparent 1px);
-  background-size: 24px 24px;
+  background-image: radial-gradient(circle, rgba(25, 75, 89, 0.10) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+/* Monvit-style organic blob (used behind the hero photo) */
+.blob {
+  position: absolute;
+  inset: 0;
+  border-radius: 47% 53% 60% 40% / 50% 56% 44% 50%;
+  background: linear-gradient(135deg, #daeaee 0%, #ffe1d7 100%);
+  z-index: 0;
 }
 
 /* Marquee animation */
@@ -74,16 +90,16 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-  background: #f1ebe0;
+  background: #f3f6f8;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #2c4a6b;
-  border-radius: 0;
+  background: #194b59;
+  border-radius: 5px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #0a1d30;
+  background: #0c2930;
 }
 
 /* Underline link animation */

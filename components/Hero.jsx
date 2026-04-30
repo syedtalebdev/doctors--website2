@@ -37,7 +37,7 @@ export default function Hero() {
 
             <p className="mt-8 text-base md:text-lg text-navy-800/80 leading-relaxed max-w-md">
               A general physician with over a decade of clinical practice — currently consulting at
-              <span className="font-semibold text-navy-950"> Saba Clinic, Mumbai</span>. Known for
+              <span className="font-semibold text-navy-950"> Saba Clinic, Hyderabad</span>. Known for
               thoughtful diagnoses, unhurried consultations, and a genuinely personal approach to
               everyday illness, chronic care, and family wellness.
             </p>
@@ -80,19 +80,13 @@ export default function Hero() {
           {/* Right image */}
           <div className="md:col-span-6 lg:col-span-7 order-1 md:order-2">
             <div className="relative">
-              {/* Big serif word behind */}
-              <div className="absolute -top-4 -left-8 font-display text-[140px] md:text-[200px] leading-none italic text-navy-900/5 select-none pointer-events-none">
-                Care.
-              </div>
-
               {/* Photo frame */}
               <div className="relative aspect-[4/5] max-w-md mx-auto">
-                {/* Decorative rotating ring */}
-                <div className="absolute -inset-6 rounded-full border border-navy-900/10 animate-slow-spin" />
-                <div className="absolute -inset-2 rounded-[2rem] border border-accent/30" />
+                {/* Monvit-style organic blob behind photo */}
+                <div className="blob -inset-6 md:-inset-10" />
 
                 {/* Photo */}
-                <div className="relative w-full h-full rounded-[2rem] overflow-hidden bg-navy-100">
+                <div className="relative w-full h-full rounded-[2.5rem] overflow-hidden bg-navy-100 z-10">
                   <Image
                     src="/doctor.jpg"
                     alt="Dr. Mohammed Mukhtar Iftekhar — General Physician"
@@ -101,32 +95,42 @@ export default function Hero() {
                     className="object-cover"
                   />
                   {/* Soft tonal overlay */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-navy-950/30 via-transparent to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-navy-950/15 via-transparent to-transparent" />
                 </div>
 
                 {/* Floating credential card */}
-                <div className="absolute -bottom-6 -left-8 bg-cream border border-navy-900/10 rounded-2xl px-5 py-4 shadow-xl shadow-navy-900/10 max-w-[220px]">
+                <div className="absolute -bottom-6 -left-8 z-20 bg-white border border-navy-100 rounded-2xl px-5 py-4 shadow-[0_20px_50px_-12px_rgba(15,27,31,0.18)] max-w-[230px]">
                   <div className="flex items-center gap-2 mb-1">
-                    <div className="w-2 h-2 rounded-full bg-accent animate-shimmer" />
-                    <span className="text-[10px] uppercase tracking-[0.2em] text-navy-700/70">
+                    <div className="w-2 h-2 rounded-full bg-accent" />
+                    <span className="text-[10px] uppercase tracking-[0.2em] text-navy-700/70 font-medium">
                       Verified
                     </span>
                   </div>
-                  <div className="font-display text-lg leading-tight text-navy-950">
-                    MBBS, MD (General Medicine)
+                  <div className="font-display font-semibold text-base leading-tight text-navy-950">
+                    MBBS, MD · General Medicine
                   </div>
-                  <div className="text-xs text-navy-700/70 mt-1">Reg. MMC No. 2014/MUM</div>
+                  <div className="text-xs text-navy-700/70 mt-1">Reg. TSMC · Active</div>
                 </div>
 
-                {/* Floating quote card */}
-                <div className="absolute -top-6 -right-4 md:-right-12 bg-navy-950 text-cream rounded-2xl px-5 py-4 shadow-2xl max-w-[200px] hidden sm:block">
-                  <div className="font-display italic text-base leading-snug">
-                    "Listen first.
-                    <br />
-                    Diagnose well."
+                {/* Floating rating card */}
+                <div className="absolute -top-6 -right-4 md:-right-12 z-20 bg-navy-950 text-white rounded-2xl px-5 py-4 shadow-[0_20px_50px_-12px_rgba(15,27,31,0.35)] max-w-[210px] hidden sm:block">
+                  <div className="flex items-center gap-1 mb-2">
+                    {[1, 2, 3, 4, 5].map((i) => (
+                      <svg
+                        key={i}
+                        className="w-3.5 h-3.5 text-accent"
+                        fill="currentColor"
+                        viewBox="0 0 20 20"
+                      >
+                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.539 1.118l-2.8-2.034a1 1 0 00-1.176 0l-2.8 2.034c-.783.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                      </svg>
+                    ))}
                   </div>
-                  <div className="text-[10px] uppercase tracking-[0.2em] text-cream/60 mt-2">
-                    — Dr. Iftekhar
+                  <div className="font-display font-semibold text-base leading-snug">
+                    4.9 patient rating
+                  </div>
+                  <div className="text-[10px] uppercase tracking-[0.2em] text-white/60 mt-1">
+                    Across 5,000+ visits
                   </div>
                 </div>
               </div>

@@ -38,10 +38,10 @@ export default function CTABanner() {
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </Link>
                 <a
-                  href="tel:+912226000000"
+                  href="tel:+914023300000"
                   className="text-cream/80 hover:text-cream link-underline text-sm md:text-right md:self-end"
                 >
-                  Or call directly: +91 22 2600 0000
+                  Or call directly: +91 40 2330 0000
                 </a>
               </div>
             </div>

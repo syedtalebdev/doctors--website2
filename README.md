@@ -1,6 +1,6 @@
 # Dr. Mohammed Mukhtar Iftekhar — Doctor Profile Website
 
-A modern, refined Next.js 14 website for **Dr. Mohammed Mukhtar Iftekhar**, a general physician practising at **Saba Clinic** in Bandra West, Mumbai. Built with the App Router, Tailwind CSS, and a deliberate editorial aesthetic — serif display typography paired with crisp sans-serif body text, on a warm cream + deep navy palette.
+A modern, refined Next.js 14 website for **Dr. Mohammed Mukhtar Iftekhar**, a general physician practising at **Saba Clinic** in Banjara Hills, Hyderabad. Built with the App Router, Tailwind CSS, and a clean healthcare aesthetic inspired by the Monvit Webflow template — Plus Jakarta Sans display + Inter body, on a white + teal + coral palette.
 
 ## Pages
 
@@ -37,7 +37,7 @@ Then open <http://localhost:3000>.
 - **Doctor's name**: currently `Dr. Mohammed Mukhtar Iftekhar` / `Dr. Iftekhar` / `Dr. M. M. Iftekhar` across the codebase.
 - **Photo**: replace `public/doctor.jpg` with a higher-resolution version when available (the included file is the photo you uploaded).
 - **Clinic photos**: the four "at the clinic" / service images are pulled from Unsplash via `next/image`. To use your own photos, drop them into `public/` and update the `src` paths in `components/AtClinic.jsx`, `app/about/page.js`, and `app/services/page.js`.
-- **Address & phone**: currently set to a placeholder Bandra West, Mumbai location. Update in `components/Footer.jsx` and `app/contact/page.js`.
+- **Address & phone**: currently set to a placeholder Banjara Hills, Hyderabad location (`Road No. 12, 500034`, `+91 40 2330 0000`). Update in `components/Footer.jsx`, `components/CTABanner.jsx`, and `app/contact/page.js`.
 - **Form submissions**: the contact form currently sets local state on submit. Wire it up to an API route (`app/api/contact/route.js`) or a service like Formspree / Resend for production use.
 
 ## File Structure

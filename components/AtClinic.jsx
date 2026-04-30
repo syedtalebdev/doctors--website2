@@ -18,7 +18,7 @@ export default function AtClinic() {
                   'Dr. M. M. Iftekhar',
                   'MBBS · MD',
                   '10+ years',
-                  'At Saba Clinic, Mumbai',
+                  'At Saba Clinic, Hyderabad',
                   'Family medicine',
                   'Listening, first',
                 ].map((t, i) => (
@@ -69,7 +69,7 @@ export default function AtClinic() {
               Dr. Iftekhar built his practice around a simple idea: spend more time with each
               patient. No rushed visits. No vague diagnoses. Just thoughtful, evidence-based
               medicine delivered with warmth — the way it should be. Today he sees patients out of
-              Saba Clinic in Mumbai.
+              Saba Clinic in Hyderabad.
             </p>
 
             <div className="mt-10 space-y-5">

@@ -180,15 +180,15 @@ export default function ContactPage() {
                       <span className="text-cream/80">
                         Saba Clinic, Ground Floor,
                         <br />
-                        Linking Road, Bandra West,
+                        Road No. 12, Banjara Hills,
                         <br />
-                        Mumbai 400050
+                        Hyderabad 500034
                       </span>
                     </li>
                     <li className="flex items-center gap-3">
                       <Phone className="w-4 h-4 text-accent flex-shrink-0" />
-                      <a href="tel:+912226000000" className="text-cream/80 hover:text-cream">
-                        +91 22 2600 0000
+                      <a href="tel:+914023300000" className="text-cream/80 hover:text-cream">
+                        +91 40 2330 0000
                       </a>
                     </li>
                     <li className="flex items-center gap-3">
@@ -249,7 +249,7 @@ export default function ContactPage() {
         <div className="mx-auto max-w-7xl px-6 md:px-10">
           <div className="relative aspect-[16/7] md:aspect-[16/5] rounded-3xl overflow-hidden border border-navy-900/10">
             <iframe
-              src="https://www.openstreetmap.org/export/embed.html?bbox=72.82%2C19.05%2C72.85%2C19.07&layer=mapnik&marker=19.0596%2C72.8295"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=78.39%2C17.40%2C78.43%2C17.43&layer=mapnik&marker=17.4126%2C78.4071"
               className="w-full h-full"
               title="Saba Clinic Location"
               loading="lazy"
