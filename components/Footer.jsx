@@ -22,13 +22,13 @@ export default function Footer() {
               <div className="relative w-11 h-11 flex items-center justify-center">
                 <div className="absolute inset-0 bg-cream rounded-full" />
                 <span className="relative font-display font-bold text-navy-900 text-xl italic">
-                  S
+                  M
                 </span>
               </div>
               <div>
-                <div className="font-display text-2xl text-cream">Saba Clinic</div>
+                <div className="font-display text-2xl text-cream">Dr. M. M. Iftekhar</div>
                 <div className="text-[10px] uppercase tracking-[0.25em] text-cream/50">
-                  Est. 2014
+                  Practising at Saba Clinic · Since 2014
                 </div>
               </div>
             </div>
@@ -106,7 +106,7 @@ export default function Footer() {
 
         {/* Bottom bar */}
         <div className="border-t border-cream/10 pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-cream/50">
-          <span>© {new Date().getFullYear()} Saba Clinic. All rights reserved.</span>
+          <span>© {new Date().getFullYear()} Dr. Mohammed Mukhtar Iftekhar. All rights reserved.</span>
           <div className="flex items-center gap-6">
             <a href="#" className="hover:text-cream">
               Privacy

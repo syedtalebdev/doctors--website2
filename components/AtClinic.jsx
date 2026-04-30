@@ -15,12 +15,12 @@ export default function AtClinic() {
             {Array.from({ length: 2 }).map((_, repeat) => (
               <div key={repeat} className="flex items-center gap-12 shrink-0">
                 {[
-                  'Patient-first care',
+                  'Dr. M. M. Iftekhar',
                   'MBBS · MD',
                   '10+ years',
-                  'Saba Clinic, Mumbai',
+                  'At Saba Clinic, Mumbai',
                   'Family medicine',
-                  'Trusted since 2014',
+                  'Listening, first',
                 ].map((t, i) => (
                   <div key={i} className="flex items-center gap-12 shrink-0">
                     <span className="font-display italic text-5xl md:text-6xl">{t}</span>
@@ -59,16 +59,17 @@ export default function AtClinic() {
           {/* Right text */}
           <div className="md:col-span-5 md:pl-8">
             <div className="text-xs uppercase tracking-[0.3em] text-accent mb-5">
-              — Our philosophy
+              — His philosophy
             </div>
             <h2 className="font-display text-4xl md:text-5xl leading-[1.1]">
               Medicine should feel
               <span className="italic text-accent"> human</span>, not clinical.
             </h2>
             <p className="mt-6 text-cream/70 leading-relaxed">
-              Saba Clinic was built around a simple idea: spend more time with each patient. No
-              rushed visits. No vague diagnoses. Just thoughtful, evidence-based medicine
-              delivered with warmth — the way it should be.
+              Dr. Iftekhar built his practice around a simple idea: spend more time with each
+              patient. No rushed visits. No vague diagnoses. Just thoughtful, evidence-based
+              medicine delivered with warmth — the way it should be. Today he sees patients out of
+              Saba Clinic in Mumbai.
             </p>
 
             <div className="mt-10 space-y-5">
@@ -100,7 +101,7 @@ export default function AtClinic() {
               href="/about"
               className="mt-10 inline-flex items-center gap-2 text-cream link-underline"
             >
-              Learn more about Dr. Saba
+              Read the full profile
               <ArrowRight className="w-4 h-4" />
             </Link>
           </div>

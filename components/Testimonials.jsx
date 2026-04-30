@@ -5,19 +5,19 @@ const testimonials = [
     name: 'Priya Mehta',
     role: 'Patient since 2019',
     quote:
-      'Dr. Saba never makes you feel rushed. He sat with my 82-year-old father, explained every medication, and even called the next day to check in. Rare these days.',
+      'Dr. Iftekhar never makes you feel rushed. He sat with my 82-year-old father, explained every medication, and even called the next day to check in. Rare these days.',
   },
   {
     name: 'Rohan Kapoor',
     role: 'Patient since 2021',
     quote:
-      'I switched to Saba Clinic after years of hopping between specialists. The clarity, the follow-through, the honesty — it changed how I think about everyday healthcare.',
+      'I started seeing Dr. Iftekhar after years of hopping between specialists. The clarity, the follow-through, the honesty — it changed how I think about everyday healthcare.',
   },
   {
     name: 'Aisha Sheikh',
     role: 'Patient since 2017',
     quote:
-      'My whole family sees Dr. Saba — three generations under one roof. He somehow remembers everything about everyone. We genuinely trust him with our health.',
+      'My whole family sees Dr. Iftekhar — three generations under one roof. He somehow remembers everything about everyone. We genuinely trust him with our health.',
   },
 ];
 

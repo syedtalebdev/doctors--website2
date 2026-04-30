@@ -15,7 +15,7 @@ export default function Hero() {
         <div className="flex items-center justify-between mb-12 md:mb-20">
           <div className="flex items-center gap-3 text-xs uppercase tracking-[0.3em] text-navy-700/70">
             <span className="w-8 h-px bg-navy-700/40" />
-            General Physician · Mumbai
+            MBBS · MD · General Physician
           </div>
           <div className="hidden md:flex items-center gap-2 text-xs text-navy-700/70">
             <Sparkles className="w-3.5 h-3.5 text-accent" />
@@ -26,18 +26,20 @@ export default function Hero() {
         <div className="grid md:grid-cols-12 gap-8 md:gap-12 items-center">
           {/* Left text */}
           <div className="md:col-span-6 lg:col-span-5 order-2 md:order-1">
+            <div className="text-xs uppercase tracking-[0.3em] text-accent mb-5">— The doctor</div>
             <h1 className="font-display font-light text-navy-950 leading-[0.95] tracking-tight">
-              <span className="block text-5xl sm:text-6xl lg:text-7xl">Health,</span>
-              <span className="block text-5xl sm:text-6xl lg:text-7xl italic text-accent">
-                attended to
+              <span className="block text-4xl sm:text-5xl lg:text-6xl">Dr. Mohammed</span>
+              <span className="block text-4xl sm:text-5xl lg:text-6xl">Mukhtar</span>
+              <span className="block text-5xl sm:text-6xl lg:text-7xl italic text-accent mt-2">
+                Iftekhar.
               </span>
-              <span className="block text-5xl sm:text-6xl lg:text-7xl">with care.</span>
             </h1>
 
             <p className="mt-8 text-base md:text-lg text-navy-800/80 leading-relaxed max-w-md">
-              At Saba Clinic, every consultation begins with listening. Dr. Saba combines
-              decade-long experience in general medicine with a deeply personal approach to
-              everyday health, family wellness, and preventive care.
+              A general physician with over a decade of clinical practice — currently consulting at
+              <span className="font-semibold text-navy-950"> Saba Clinic, Mumbai</span>. Known for
+              thoughtful diagnoses, unhurried consultations, and a genuinely personal approach to
+              everyday illness, chronic care, and family wellness.
             </p>
 
             <div className="mt-10 flex flex-wrap items-center gap-4">
@@ -93,7 +95,7 @@ export default function Hero() {
                 <div className="relative w-full h-full rounded-[2rem] overflow-hidden bg-navy-100">
                   <Image
                     src="/doctor.jpg"
-                    alt="Dr. Saba — General Physician"
+                    alt="Dr. Mohammed Mukhtar Iftekhar — General Physician"
                     fill
                     priority
                     className="object-cover"
@@ -124,7 +126,7 @@ export default function Hero() {
                     Diagnose well."
                   </div>
                   <div className="text-[10px] uppercase tracking-[0.2em] text-cream/60 mt-2">
-                    — Dr. Saba
+                    — Dr. Iftekhar
                   </div>
                 </div>
               </div>

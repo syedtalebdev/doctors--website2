@@ -4,8 +4,9 @@ import { Award, BookOpen, GraduationCap, Heart, Stethoscope, Users } from 'lucid
 import CTABanner from '@/components/CTABanner';
 
 export const metadata = {
-  title: 'About — Saba Clinic',
-  description: 'Meet Dr. Saba — a decade of compassionate general medicine in Mumbai.',
+  title: 'About — Dr. Mohammed Mukhtar Iftekhar',
+  description:
+    'Meet Dr. Mohammed Mukhtar Iftekhar — MBBS, MD (General Medicine). A decade of compassionate general practice in Mumbai, currently consulting at Saba Clinic.',
 };
 
 export default function AboutPage() {
@@ -21,18 +22,23 @@ export default function AboutPage() {
 
           <div className="grid md:grid-cols-12 gap-10 items-center">
             <div className="md:col-span-7">
-              <h1 className="font-display text-5xl md:text-7xl lg:text-8xl text-navy-950 leading-[0.95]">
-                A decade of
-                <br />
-                <span className="italic text-accent">listening</span>,
-                <br />
-                healing, &amp; care.
+              <div className="text-xs uppercase tracking-[0.3em] text-navy-700/70 mb-3">
+                MBBS · MD (General Medicine)
+              </div>
+              <h1 className="font-display text-navy-950 leading-[0.95]">
+                <span className="block text-4xl md:text-6xl lg:text-7xl">Dr. Mohammed</span>
+                <span className="block text-4xl md:text-6xl lg:text-7xl">Mukhtar</span>
+                <span className="block text-5xl md:text-7xl lg:text-8xl italic text-accent mt-2">
+                  Iftekhar.
+                </span>
               </h1>
               <p className="mt-8 text-lg text-navy-800/80 max-w-xl leading-relaxed">
-                Dr. Saba founded Saba Clinic in 2014 with a clear conviction — that good
-                medicine begins long before a prescription is written. It begins with
-                presence, with attention, with the patience to truly understand what's
-                happening with the person sitting across from you.
+                A general physician who has built his decade-long practice around a clear
+                conviction — that good medicine begins long before a prescription is written. It
+                begins with presence, with attention, with the patience to truly understand
+                what's happening with the person sitting across from you. Today he sees patients
+                at <span className="font-semibold text-navy-950">Saba Clinic</span> in Bandra
+                West, Mumbai.
               </p>
             </div>
 
@@ -42,7 +48,7 @@ export default function AboutPage() {
                 <div className="relative w-full h-full rounded-[2rem] overflow-hidden">
                   <Image
                     src="/doctor.jpg"
-                    alt="Dr. Saba"
+                    alt="Dr. Mohammed Mukhtar Iftekhar"
                     fill
                     className="object-cover"
                     sizes="(max-width: 768px) 90vw, 400px"
@@ -66,7 +72,7 @@ export default function AboutPage() {
                 <h2 className="font-display text-4xl md:text-5xl text-navy-950 leading-tight">
                   From medical
                   <br />
-                  school to <span className="italic">Saba</span>.
+                  school to <span className="italic">Saba Clinic</span>.
                 </h2>
               </div>
             </div>
@@ -74,8 +80,9 @@ export default function AboutPage() {
             <div className="md:col-span-8 space-y-6 text-navy-800/85 text-lg leading-relaxed">
               <p>
                 After completing his MBBS from Grant Medical College, Mumbai, and pursuing his
-                MD in General Medicine, Dr. Saba spent five years at one of the city's busiest
-                public hospitals — an experience he calls the most formative of his career.
+                MD in General Medicine, Dr. Iftekhar spent five years at one of the city's
+                busiest public hospitals — an experience he calls the most formative of his
+                career.
               </p>
               <p>
                 "You learn medicine quickly in a place like that," he reflects. "But you also
@@ -86,15 +93,15 @@ export default function AboutPage() {
                 "Every patient deserves to feel heard before they're handed a prescription."
               </p>
               <p>
-                In 2014, he opened Saba Clinic in Bandra — a small, deliberately quiet practice
-                designed to do one thing well: deliver thoughtful general medicine to families
-                across Mumbai. A decade and over five thousand patients later, the
-                philosophy hasn't changed.
+                In 2014, he established his own practice at Saba Clinic in Bandra — a small,
+                deliberately quiet space designed to do one thing well: deliver thoughtful
+                general medicine to families across Mumbai. A decade and over five thousand
+                patients later, the philosophy hasn't changed.
               </p>
               <p>
-                Outside of the clinic, Dr. Saba continues to publish in peer-reviewed
-                journals, mentors junior doctors, and is an active member of the Indian
-                Medical Association.
+                Outside of the consultation room, Dr. Iftekhar continues to publish in
+                peer-reviewed journals, mentors junior doctors, and is an active member of the
+                Indian Medical Association.
               </p>
             </div>
           </div>
@@ -130,7 +137,7 @@ export default function AboutPage() {
               {
                 icon: Stethoscope,
                 year: '2014',
-                title: 'Founded Saba Clinic',
+                title: 'Established practice at Saba Clinic',
                 place: 'Bandra West, Mumbai',
               },
               {
@@ -180,7 +187,7 @@ export default function AboutPage() {
             — At the clinic
           </div>
           <h2 className="font-display text-4xl md:text-5xl text-navy-950 leading-tight max-w-3xl mb-12">
-            A look inside <span className="italic">Saba Clinic</span>.
+            A look inside the <span className="italic">consulting room</span>.
           </h2>
 
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">

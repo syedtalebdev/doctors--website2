@@ -35,8 +35,8 @@ export default function ContactPage() {
               </h1>
             </div>
             <p className="md:col-span-4 text-navy-800/70 leading-relaxed">
-              Whether you'd like to book a consultation, ask a question, or simply learn more
-              about how we work — we'd love to hear from you.
+              Whether you'd like to book a consultation with Dr. Iftekhar, ask a question, or
+              simply learn more about how the practice works — we'd love to hear from you.
             </p>
           </div>
         </div>

@@ -41,14 +41,14 @@ export default function Navbar() {
           <div className="relative w-10 h-10 flex items-center justify-center">
             <div className="absolute inset-0 bg-navy-900 rounded-full" />
             <div className="absolute inset-[3px] bg-cream rounded-full" />
-            <span className="relative font-display font-bold text-navy-900 text-lg italic">S</span>
+            <span className="relative font-display font-bold text-navy-900 text-lg italic">M</span>
           </div>
           <div className="flex flex-col leading-none">
-            <span className="font-display font-semibold text-navy-900 text-xl tracking-tight">
-              Saba Clinic
+            <span className="font-display font-semibold text-navy-900 text-lg tracking-tight">
+              Dr. M. M. Iftekhar
             </span>
             <span className="text-[10px] uppercase tracking-[0.25em] text-navy-700/70 mt-0.5">
-              Est. 2014
+              General Physician · Saba Clinic
             </span>
           </div>
         </Link>

@@ -18,10 +18,17 @@ const dmSans = DM_Sans({
 });
 
 export const metadata = {
-  title: 'Saba Clinic — Compassionate General Medicine',
+  title: 'Dr. Mohammed Mukhtar Iftekhar — General Physician, Mumbai',
   description:
-    'Saba Clinic provides comprehensive general medical care with a decade of trusted experience. Book a consultation with Dr. Saba today.',
-  keywords: ['Saba Clinic', 'General Physician', 'Doctor', 'Family Medicine', 'Healthcare'],
+    'Official profile of Dr. Mohammed Mukhtar Iftekhar (MBBS, MD), a general physician with over a decade of experience. Consulting at Saba Clinic, Bandra West, Mumbai.',
+  keywords: [
+    'Dr. Mohammed Mukhtar Iftekhar',
+    'Dr. Iftekhar',
+    'General Physician Mumbai',
+    'Saba Clinic',
+    'Family Medicine',
+    'Bandra Doctor',
+  ],
 };
 
 export default function RootLayout({ children }) {

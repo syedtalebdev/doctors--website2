@@ -51,7 +51,7 @@ export default function ServicesPreview() {
         <div className="grid md:grid-cols-12 gap-8 mb-16 items-end">
           <div className="md:col-span-7">
             <div className="text-xs uppercase tracking-[0.3em] text-accent mb-4">
-              — What we do
+              — What he treats
             </div>
             <h2 className="font-display text-5xl md:text-6xl text-navy-950 leading-[1.05]">
               Comprehensive care,
@@ -61,8 +61,9 @@ export default function ServicesPreview() {
           </div>
           <div className="md:col-span-5 md:pb-2">
             <p className="text-navy-800/70 leading-relaxed">
-              From your first cold to managing a lifelong condition, Saba Clinic offers a full
-              spectrum of general medical services — under one calm, attentive roof.
+              From your first cold to managing a lifelong condition, Dr. Iftekhar offers a full
+              spectrum of general medical services at Saba Clinic — under one calm, attentive
+              roof.
             </p>
             <Link
               href="/services"

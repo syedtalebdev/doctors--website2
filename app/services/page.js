@@ -15,9 +15,9 @@ import {
 import CTABanner from '@/components/CTABanner';
 
 export const metadata = {
-  title: 'Services — Saba Clinic',
+  title: 'Services — Dr. Mohammed Mukhtar Iftekhar',
   description:
-    'Explore the full range of medical services offered at Saba Clinic — from general consultations to chronic care.',
+    'Explore the full range of medical services offered by Dr. Iftekhar at Saba Clinic — from general consultations and chronic care to vaccinations and preventive screenings.',
 };
 
 const detailedServices = [
@@ -101,7 +101,8 @@ export default function ServicesPage() {
           <div className="grid md:grid-cols-2 gap-12 mt-12">
             <p className="text-lg text-navy-800/80 leading-relaxed">
               Whether it's a sudden fever, a long-term condition, or just an annual check-up,
-              Saba Clinic offers comprehensive primary care tailored to your needs.
+              Dr. Iftekhar offers comprehensive primary care tailored to your needs — all
+              under one roof at Saba Clinic.
             </p>
             <div className="flex flex-wrap gap-3 items-start">
               {['Same-day visits', 'In-house ECG', 'Lab partnerships', 'Family plans'].map(
@@ -185,8 +186,8 @@ export default function ServicesPage() {
               </h2>
             </div>
             <p className="md:col-span-5 text-navy-800/70 leading-relaxed">
-              A few extra services that round out everyday care, available to all our patients
-              at no additional consultation fee.
+              A few extra services that round out everyday care, available to all of Dr.
+              Iftekhar's patients at no additional consultation fee.
             </p>
           </div>
 
@@ -219,7 +220,7 @@ export default function ServicesPage() {
             — Your visit
           </div>
           <h2 className="font-display text-4xl md:text-5xl text-navy-950 leading-tight max-w-3xl mb-16">
-            How a visit to Saba Clinic <span className="italic">flows</span>.
+            How a visit with Dr. Iftekhar <span className="italic">flows</span>.
           </h2>
 
           <div className="grid md:grid-cols-4 gap-px bg-navy-900/10 border border-navy-900/10 rounded-3xl overflow-hidden">
@@ -237,7 +238,7 @@ export default function ServicesPage() {
               {
                 step: '03',
                 title: 'Consult',
-                desc: 'Up to 30 minutes with Dr. Saba — we never rush. All questions welcome.',
+                desc: 'Up to 30 minutes with Dr. Iftekhar — never rushed. All questions welcome.',
               },
               {
                 step: '04',
